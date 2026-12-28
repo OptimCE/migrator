@@ -4,6 +4,16 @@
       "version": 2,
       "file": "002_crm_source.sql",
       "description": "Allow CRM-sourced simulations (source, sharing operation, period)"
+    },
+    {
+      "version": 3,
+      "file": "003_column_mapping.sql",
+      "description": "Column mapping of an uploaded file, coded file errors"
+    },
+    {
+      "version": 4,
+      "file": "004_calculation_method.sql",
+      "description": "Calculation method of a simulation"
     }
   ]
 }

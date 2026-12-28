@@ -109,6 +109,36 @@
       "version": 22,
       "file": "022_community_public_contact.sql",
       "description": "community: public contact (contact_email, contact_phone) for the directory"
+    },
+    {
+      "version": 23,
+      "file": "023_sharing_operation_territory.sql",
+      "description": "sharing_operation: building address and CER proximity basis; districts per covered commune"
+    },
+    {
+      "version": 24,
+      "file": "024_email_suppression_repair.sql",
+      "description": "email_suppression: relabel Brevo unsubscribes, unblock addresses blocked at send time"
+    },
+    {
+      "version": 25,
+      "file": "025_optional_member_fields.sql",
+      "description": "member, individual, company: only the core is required (IBAN, addresses, NRN, email, VAT number and manager optional)"
+    },
+    {
+      "version": 26,
+      "file": "026_optional_meter_fields.sql",
+      "description": "meter: only the core is required (meter_number, id_address, phases_number optional)"
+    },
+    {
+      "version": 27,
+      "file": "027_regulatory_episode_no.sql",
+      "description": "regulatory_link_status: one row per stay (episode_no); the alignment of meter_data keeps to the stay"
+    },
+    {
+      "version": 28,
+      "file": "028_audit_log_idempotency_key.sql",
+      "description": "audit_log: idempotency_key, so that a retried entry is written once"
     }
   ]
 }

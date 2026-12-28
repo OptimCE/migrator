@@ -9,6 +9,11 @@
       "version": 3,
       "file": "003_crm_source.sql",
       "description": "Allow CRM-sourced generations (source, sharing operation, period)"
+    },
+    {
+      "version": 4,
+      "file": "004_column_mapping.sql",
+      "description": "Column mapping of an uploaded file, coded file errors"
     }
   ]
 }

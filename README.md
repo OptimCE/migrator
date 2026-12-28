@@ -91,18 +91,18 @@ Which version a set starts at depends on who creates the database:
   Those sets therefore **start at version 2** and ship no bootstrap migration.
 
 **`schema.sql` is not "version 1 forever", and that is the part people get wrong.**
-`allocation-key-generation/scripts/sql/schema.sql` inserts rows 1, 2 **and** 3, so a
-database created from it today is already at 3 and this migrator correctly skips both of
+`allocation-key-generation/scripts/sql/schema.sql` inserts rows 1 to 4, so a
+database created from it today is already at 4 and this migrator correctly skips all of
 its files. They exist for the databases created *before* them.
 
 | set | starts at | top version here | upstream source |
 |---|---|---|---|
-| `optimce-crm`             | 1 | 22 | `crm-backend/database_script/*.sql` |
-| `allocation-key`          | 2 |  3 | `allocation-key-generation/scripts/sql/migrations/` |
-| `simulation-key`          | 2 |  2 | `simulation-key/scripts/sql/migrations/` |
+| `optimce-crm`             | 1 | 28 | `crm-backend/database_script/*.sql` |
+| `allocation-key`          | 2 |  4 | `allocation-key-generation/scripts/sql/migrations/` |
+| `simulation-key`          | 2 |  4 | `simulation-key/scripts/sql/migrations/` |
 | `news-board`              | — |  — | `news-board/scripts/sql/` — nothing pending yet |
 | `billing`                 | 2 |  3 | `billing/scripts/sql/migrations/` |
-| `administrative-document` | 2 |  6 | `administrative-document/scripts/sql/seeds/` (2), `.../scripts/sql/migrations/` (3+) |
+| `administrative-document` | 2 |  8 | `administrative-document/scripts/sql/seeds/` (2), `.../scripts/sql/migrations/` (3+) |
 
 **A manifest `description` must be byte-identical to the string the upstream
 `schema.sql` self-inserts for that version.** A fresh install writes it from

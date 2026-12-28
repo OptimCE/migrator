@@ -24,6 +24,16 @@
       "version": 6,
       "file": "006_phase4.sql",
       "description": "Phase 4: reminder ladder, reception address, summary setting"
+    },
+    {
+      "version": 7,
+      "file": "007_key_description_v2.sql",
+      "description": "Key description v2: pro rata in words, share of the available injection"
+    },
+    {
+      "version": 8,
+      "file": "008_audit_outbox.sql",
+      "description": "What the core is yet to be told of an event, kept with it: audit lines and badges"
     }
   ]
 }
